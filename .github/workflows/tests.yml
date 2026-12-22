@@ -7,7 +7,8 @@ jobs:
   # has changed between Python versions, so every supported one runs the
   # browser cases.
   versions:
-    runs-on: ubuntu-latest
+    # Not ubuntu-latest: from 26.04 it has no Python below 3.10 (2026-12-22).
+    runs-on: ubuntu-24.04
     strategy:
       fail-fast: false
       matrix:
